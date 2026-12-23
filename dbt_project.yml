@@ -1,0 +1,6 @@
+name: revenueos
+version: '1.0'
+profile: revenueos
+models:
+  revenueos:
+    +materialized: table

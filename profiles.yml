@@ -1,0 +1,7 @@
+revenueos:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: revenue.duckdb
+      threads: 2

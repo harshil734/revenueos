@@ -1,0 +1,12 @@
+.bootstrap/
+.venv/
+__pycache__/
+logs/
+target/
+dbt_packages/
+.user.yml
+*.duckdb*
+raw/
+.pbi/
+*.local
+.DS_Store
